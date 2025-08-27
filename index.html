@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PayPal ボタン表示サンプル</title>
+</head>
+<body>
+  <h2>PayPalで支払う</h2>
+  
+  <!-- PayPalボタンを表示するコンテナ -->
+  <div id="paypal-container-SU28JLXVKXMBN"></div>
+
+  <!-- PayPal SDK 読み込み -->
+  <script 
+    src="https://www.paypal.com/sdk/js?client-id=BAATzhRve5wSvg0QQBpZEgzJhnsLmCtXnepAqggQe3On7L4Hv8etMnn-PcddvASUscTFYVN5TbTEo42YTQ&components=hosted-buttons&disable-funding=venmo&currency=JPY">
+  </script>
+
+  <!-- Hosted Button レンダリング -->
+  <script>
+    paypal.HostedButtons({
+      hostedButtonId: "SU28JLXVKXMBN",
+    }).render("#paypal-container-SU28JLXVKXMBN");
+  </script>
+</body>
+</html>
